@@ -1,0 +1,17 @@
+{
+  "name": "typemaster",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "dev": "vite"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "sensible-lorem": "^1.0.3"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
